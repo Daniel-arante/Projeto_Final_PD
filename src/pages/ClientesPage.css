@@ -1,0 +1,36 @@
+@import './ProdutosPage.css';
+
+.data-table tbody tr:hover {
+  background-color: rgba(66, 153, 225, 0.05); 
+  transition: background-color 0.2s ease;
+}
+
+.data-table td code {
+  background-color: #edf2f7;
+  color: #2d3748;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.page__subtitle {
+  color: #718096;
+  font-weight: 400;
+}
+
+.page {
+  animation: fadeIn 0.4s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

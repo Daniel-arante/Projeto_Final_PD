@@ -3,6 +3,7 @@ import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import CrmLayout from './layout/CrmLayout';
 import PlaceholderPage from './pages/PlaceholderPage';
 import ProdutosPage from './pages/ProdutosPage';
+import ClientesPage from './pages/ClientesPage'; 
 import './styles/shared.css';
 import './styles/inputs.css';
 
@@ -30,19 +31,10 @@ function App() {
             }
           />
 
-          {/* Cadastros — submenu */}
           <Route path="cadastros/produtos" element={<ProdutosPage />} />
-          <Route
-            path="cadastros/clientes"
-            element={
-              <PlaceholderPage
-                title="Clientes"
-                description="Cadastro de clientes — use o mesmo padrão da página de Produtos."
-              />
-            }
-          />
+          
+          <Route path="cadastros/clientes" element={<ClientesPage />} />
 
-          {/* Relatórios — submenu */}
           <Route
             path="relatorios/vendas"
             element={
