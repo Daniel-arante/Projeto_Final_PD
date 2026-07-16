@@ -42,3 +42,98 @@
   padding: 0.35rem 0.65rem;
   font-size: 0.8rem;
 }
+
+body.dark-mode {
+  background-color: #121824 !important;
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .page__card,
+body.dark-mode .stat-card,
+body.dark-mode .dashboard__card,
+body.dark-mode .kpi-card {
+  background-color: #1e293b !important;
+  color: #f1f5f9 !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3) !important;
+  border-color: #334155 !important;
+}
+
+body.dark-mode .page__subtitle,
+body.dark-mode .stat-card__label,
+body.dark-mode .stat-card__desc,
+body.dark-mode .item-info__secondary,
+body.dark-mode .kpi-card__title {
+  color: #94a3b8 !important;
+}
+
+body.dark-mode .stat-card__value,
+body.dark-mode .item-info__primary,
+body.dark-mode .dashboard__card-header h3,
+body.dark-mode h1, body.dark-mode h2, body.dark-mode h3 {
+  color: #ffffff !important;
+}
+
+body.dark-mode .data-table th {
+  background-color: #334155 !important;
+  color: #f1f5f9 !important;
+}
+
+body.dark-mode .data-table td {
+  border-bottom-color: #334155 !important;
+  color: #cbd5e1 !important;
+}
+
+body.dark-mode .data-table tbody tr:hover {
+  background-color: rgba(255, 255, 255, 0.03) !important;
+}
+
+body.dark-mode .dashboard__list-item {
+  background-color: #1e293b !important;
+  border: 1px solid #334155;
+}
+
+body.dark-mode .dashboard__list-item:hover {
+  background-color: #334155 !important;
+}
+
+body.dark-mode .item-badge {
+  background-color: #334155 !important;
+  color: #cbd5e1 !important;
+}
+
+body.dark-mode .text-input,
+body.dark-mode .input {
+  background-color: #0f172a !important;
+  border-color: #334155 !important;
+  color: #ffffff !important;
+}
+
+body.dark-mode .data-table td code {
+  background-color: #334155 !important;
+  color: #e2e8f0 !important;
+}
+
+.theme-toggle-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #3182ce;
+  color: white;
+  border: none;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  z-index: 9999;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.theme-toggle-btn:hover {
+  transform: scale(1.1);
+  background-color: #2b6cb0;
+}
